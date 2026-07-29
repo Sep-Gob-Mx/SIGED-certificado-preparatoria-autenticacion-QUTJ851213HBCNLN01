@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-QUTJ851213HBCNLN01
+QUTJ851213HBCNLN01
